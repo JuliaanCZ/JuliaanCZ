@@ -24,49 +24,46 @@ Mi foco actual es **QA**. Diseño planes y escenarios de prueba, trabajo con **P
 
 ## Lenguajes y herramientas
 
-![JavaScript](https://img.shields.io/badge/JavaScript-161616?style=flat-square&logo=javascript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-161616?style=flat-square)
-![Node.js](https://img.shields.io/badge/Node.js-166534?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-166534?style=flat-square&logo=postgresql&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-166534?style=flat-square&logo=githubactions&logoColor=white)
-![k6](https://img.shields.io/badge/k6-B91C1C?style=flat-square&logo=k6&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-B91C1C?style=flat-square)
-**Desarrollo y datos** · JavaScript, SQL, Node.js y PostgreSQL
+<table align="center">
+  <tr>
+    <td align="center" width="146">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/javascript.svg" width="46" height="46" alt=""><br>
+      <strong>JavaScript</strong>
+    </td>
+    <td align="center" width="146">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/nodejs-auto.svg" width="46" height="46" alt=""><br>
+      <strong>Node.js</strong>
+    </td>
+    <td align="center" width="146">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/postgresql-auto.svg" width="46" height="46" alt=""><br>
+      <strong>PostgreSQL · SQL</strong>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="146">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/playwright-auto.svg" width="46" height="46" alt=""><br>
+      <strong>Playwright</strong>
+    </td>
+    <td align="center" width="146">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/k6-auto.svg" width="46" height="46" alt=""><br>
+      <strong>k6</strong>
+    </td>
+    <td align="center" width="146">
+      <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/githubactions-auto.svg" width="46" height="46" alt=""><br>
+      <strong>GitHub Actions</strong>
+    </td>
+  </tr>
+</table>
 
-## Actividad en GitHub
-<img src="https://skillicons.dev/icons?i=js,nodejs,postgres&amp;theme=dark" width="142" alt="JavaScript, Node.js y PostgreSQL">
-
-[Calendario de contribuciones](https://github.com/JuliaanCZ#contribution-graph) · [Pull requests que abrí](https://github.com/search?q=is%3Apr+author%3AJuliaanCZ&type=pullrequests)
-**QA y automatización**
-
-<details>
-  <summary>Ver animación de contribuciones</summary>
-![Playwright](https://img.shields.io/badge/Playwright-991B1B?style=for-the-badge)
-![k6](https://img.shields.io/badge/k6-991B1B?style=for-the-badge&logo=k6&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14532D?style=for-the-badge&logo=githubactions&logoColor=white)
-
-  <p align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuliaanCZ/JuliaanCZ/output/contribuciones-oscuro.svg">
-      <img width="640" alt="Gráfico animado de mis contribuciones en GitHub" src="https://raw.githubusercontent.com/JuliaanCZ/JuliaanCZ/output/contribuciones-claro.svg">
-    </picture>
-  </p>
-</details>
 ## Actividad en GitHub
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuliaanCZ/JuliaanCZ/output/contribuciones-oscuro.svg">
-    <img width="760" alt="Calendario animado de contribuciones de los últimos 12 meses, con meses, días e intensidad de actividad." src="https://raw.githubusercontent.com/JuliaanCZ/JuliaanCZ/output/contribuciones-claro.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuliaanCZ/JuliaanCZ/output/contribuciones-oscuro.svg?v=rotulado">
+    <img width="760" alt="Calendario animado de contribuciones de los últimos 12 meses. Los meses están arriba, los días a la izquierda y la intensidad de actividad se indica en verde." src="https://raw.githubusercontent.com/JuliaanCZ/JuliaanCZ/output/contribuciones-claro.svg?v=rotulado">
   </picture>
-</p>
-
-<p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3AJuliaanCZ&amp;type=pullrequests">
-    <img src="https://img.shields.io/badge/Ver_mis_pull_requests-14532D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver mis pull requests">
-  </a>
 </p>
 
 ## Conectemos
 
-Si quieres conversar sobre un proyecto o una idea que valga la pena poner a prueba, escríbeme por **[LinkedIn](https://www.linkedin.com/in/juli%C3%A1n-camacho-645a3a403/)**
+Si quieres conversar sobre un proyecto o una idea que valga la pena poner a prueba, escríbeme por **[LinkedIn](https://www.linkedin.com/in/juli%C3%A1n-camacho-645a3a403/)**.

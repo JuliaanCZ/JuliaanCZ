@@ -31,13 +31,19 @@ Mi foco actual es **QA**. Diseño planes y escenarios de prueba, trabajo con **P
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-166534?style=flat-square&logo=githubactions&logoColor=white)
 ![k6](https://img.shields.io/badge/k6-B91C1C?style=flat-square&logo=k6&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-B91C1C?style=flat-square)
+**Desarrollo y datos** · JavaScript, SQL, Node.js y PostgreSQL
 
 ## Actividad en GitHub
+<img src="https://skillicons.dev/icons?i=js,nodejs,postgres&amp;theme=dark" width="142" alt="JavaScript, Node.js y PostgreSQL">
 
 [Calendario de contribuciones](https://github.com/JuliaanCZ#contribution-graph) · [Pull requests que abrí](https://github.com/search?q=is%3Apr+author%3AJuliaanCZ&type=pullrequests)
+**QA y automatización**
 
 <details>
   <summary>Ver animación de contribuciones</summary>
+![Playwright](https://img.shields.io/badge/Playwright-991B1B?style=for-the-badge)
+![k6](https://img.shields.io/badge/k6-991B1B?style=for-the-badge&logo=k6&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-14532D?style=for-the-badge&logo=githubactions&logoColor=white)
 
   <p align="center">
     <picture>
@@ -46,7 +52,21 @@ Mi foco actual es **QA**. Diseño planes y escenarios de prueba, trabajo con **P
     </picture>
   </p>
 </details>
+## Actividad en GitHub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuliaanCZ/JuliaanCZ/output/contribuciones-oscuro.svg">
+    <img width="760" alt="Calendario animado de contribuciones de los últimos 12 meses, con meses, días e intensidad de actividad." src="https://raw.githubusercontent.com/JuliaanCZ/JuliaanCZ/output/contribuciones-claro.svg">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/search?q=is%3Apr+author%3AJuliaanCZ&amp;type=pullrequests">
+    <img src="https://img.shields.io/badge/Ver_mis_pull_requests-14532D?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Ver mis pull requests">
+  </a>
+</p>
 
 ## Conectemos
 
-Si quieres conversar sobre un proyecto o una idea que valga la pena poner a prueba, escríbeme por **[LinkedIn](https://www.linkedin.com/in/juli%C3%A1n-camacho-645a3a403/)**.
+Si quieres conversar sobre un proyecto o una idea que valga la pena poner a prueba, escríbeme por **[LinkedIn](https://www.linkedin.com/in/juli%C3%A1n-camacho-645a3a403/)**

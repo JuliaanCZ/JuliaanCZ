@@ -1,0 +1,39 @@
+name: Gráfico de contribuciones
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/contribuciones.yml]
+  schedule:
+    - cron: '23 11 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grafico-contribuciones
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generar SVG para los temas claro y oscuro
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/contribuciones-claro.svg?palette=github-light&color_snake=#b91c1c&color_dots=#ebedf0,#bbf7d0,#4ade80,#15803d,#14532d
+            dist/contribuciones-oscuro.svg?palette=github-dark&color_snake=#f87171&color_dots=#262626,#164e2d,#15803d,#4ade80,#dcfce7
+
+      - name: Publicar los SVG en la rama output
+        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: true
+          allow_empty_commit: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
